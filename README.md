@@ -2,8 +2,6 @@
 
 **Name:** Daniel Hu
 
-**UMID:** 41313424
-
 My personal planning tool is a small travel planner written in [Jac](https://www.jaseci.org/).
 You enter your trip and the hotels, flights, and activities you are considering, and the
 planner keeps track of the budget, checks your must-have requirements, flags risky bookings,
